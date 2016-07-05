@@ -7,7 +7,7 @@ Elegimos la opción **ventas**, para la emisión de las facturas de exportación
 
 ![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_exp1.png)
 
-Una vez ejecutado haciendo Click en el ícono nuevo, el sistema iniciará la elaboración de la factura a través del formulario de ventas, con los campos algunos por defecto ya creados, otros opcionales y los de campo obligatorio señalados con asterisco (*), las flechas en la imagen indican el acceso a opciones de selección, abrir y/o guardar haciendo Click en cada una de ellas tal como se muestra a continuación:
+Una vez ejecutado haciendo Click en el ícono **nuevo**, el sistema iniciará la elaboración de la factura a través del formulario de ventas, con los campos algunos por defecto ya creados, otros opcionales y los de campo obligatorio señalados con asterisco (*), las flechas en la imagen indican el acceso a opciones de selección, abrir y/o guardar haciendo Click en cada una de ellas tal como se muestra a continuación:
 ![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_exp2.png)
 
 1. Registramos y/o elegimos al cliente del banco de datos del sistema.
@@ -47,3 +47,35 @@ Una vez guardado el Formulario de Venta, aparecerá el registro de la factura co
 
 ![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_exp4.png)
 
+Previamente el sistema desplegara una ventana mostrando el estado, al funcionario responsable en la administración y el campo para algún proveído, que a solo guardar la factura estará finalizada con código de control generado.
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_exp5.png)
+
+Verificada la factura, pasando al campo siguiente, será finalizada.
+
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_exp6.png)
+
+1. Estado de elaboración de la factura en estado Finalizados.
+2. Ícono que permite la impresión de la factura oficial concluida.
+3. Ícono siguiente, opción que permitió pasar al estado finalizado.
+
+Ejecutando Click en el ícono Imprimir la factura de exportación se encuentra en estado de impresión en un original más tres copias.
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_exp7.png)
+
+Una vez finalizado la elaboración de una factura, esta puede contener algún error o no ser realizada la transacción comercial, por lo que es necesaria la anulación de la factura elaborada. En este caso procederemos a su anulación de la siguiente manera:
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_exp8.png)
+
+1. Hacemos Click en ícono Anular, la factura elaborada debe encontrarse en estado finalizado para poder ser anulado.
+2. En el ícono Imprimir podemos imprimir o verificar el reporte de la factura anulada.
+3. En la ventana de Anulados verificamos la factura anulada y su estado, como se muestra en la imagen anterior:
+
+Haciendo Click en el ícono Imprimir en la ventana de anulados y sobre la factura anulada obtendremos el reporte de la factura.
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_exp9.png)
+
+El sistema genera también por las ventas efectuadas el correspondiente Libro de Ventas estándar de acuerdo al modelo publicado por la Administración Tributaria, tal como muestra la siguiente imagen: 
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_exp10.png)
