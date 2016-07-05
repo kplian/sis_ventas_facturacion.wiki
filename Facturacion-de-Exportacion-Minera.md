@@ -66,3 +66,6 @@ Haciendo Click en el ícono Imprimir en la ventana de anulados y sobre la factur
 
 ![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/sis9.png)
 
+Reporte de la Factura de Exportación anulada.
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/sis10.png)
