@@ -12,3 +12,20 @@ Elegimos la opción **ventas**, para la emisión de las facturas de exportación
 Una vez ejecutado el ícono **nuevo**, el sistema iniciará la elaboración de la factura a través del formulario de ventas con los campos a ser llenados, algunos por defecto ya creados, otros opcionales y los de campo obligatorio señalados con asterisco (*), las flechas en la imagen indican el acceso a opciones de selección, abrir y/o guardar haciendo Click en cada una de ellas tal como se muestra a continuación:
 
 ![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/sis2.png)
+
+
+1. Registramos y/o elegimos al cliente del banco de datos del sistema.
+2. Registramos el NIT del cliente y/o aparecerá automáticamente de la base de datos.
+3. Ingresamos el ICOTERM y puerto de destino.
+4. Seleccionamos el tipo de moneda a utilizar en la operación.
+5. Ingresamos el tipo de cambio a la fecha de la operación.
+6. La fecha de factura mostrará por defecto la del día de la operación.
+7. El campo de la sucursal el sistema los generara de forma automática.
+8. Registra información complementaria para la factura a cerca de unidades, cantidades, órdenes, despachos y otros que sean necesarios de aclarar.
+9. En este campo se elegirá el tipo de moneda a aplicar para en el cobro, que para la facturación exportación será en moneda extranjera.
+10. Este campo registra el monto de la transacción efectuada, que necesariamente debe ser igual al total del campo 13, de lo contrario no podrá ser guardado generando el sistema un mensaje por la diferencia.
+11. Ingresando al detalle, por defecto el sistema ejecuta los atributos de la transacción los cuales se pueden seleccionar como ser: tipo de producto, mineral, unidad de medida, ingresamos el peso bruto, ley mineral, pesos finos y cotización del mineral en base a lo cuales se generara un total del valor bruto de la exportación.
+12. Este valor total bruto aparecerá automáticamente en el campo de valor bruto al cual se suman Transporte FOB, Seguros FOB y otros FOB para obtener un total FOB.
+13. Ingresamos los campos del Transporte CIF, Seguros CIF y Gastos portuarios para obtener un Total de valor CIF, monto total de la transacción que debe ser igual al campo 10, luego ejecutamos guardar generándose automáticamente el número de la factura y número de orden.
+
+Una vez guardado el Formulario de Venta, aparecerá el registro de la factura como se muestra en la imagen siguiente:
