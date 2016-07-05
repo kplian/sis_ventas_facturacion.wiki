@@ -29,3 +29,23 @@ Una vez ejecutado el ícono **nuevo**, el sistema iniciará la elaboración de l
 13. Ingresamos los campos del Transporte CIF, Seguros CIF y Gastos portuarios para obtener un Total de valor CIF, monto total de la transacción que debe ser igual al campo 10, luego ejecutamos guardar generándose automáticamente el número de la factura y número de orden.
 
 Una vez guardado el Formulario de Venta, aparecerá el registro de la factura como se muestra en la imagen siguiente:
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/sis3.png)
+
+1. Muestra el estado de ejecución en el que se encuentra la factura.
+2. Podemos imprimir la factura en borrador para la verificación de algún dato, como se muestra en la imagen siguiente.
+3. Pasa al siguiente estado de factura finalizados.
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/sis4.png)
+
+Verificada la factura, pasando al campo siguiente, será finalizada.
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/sis5.png)
+
+1. Estado de elaboración de la factura en estado Finalizados.
+2. Ícono siguiente, opción que permite pasar al estado finalizado.
+3. Ícono que permite la impresión de la factura oficial concluida.
+
+Previamente el sistema desplegara una ventana mostrando el estado, al funcionario responsable en la administración y el campo para algún proveído, que a solo guardar la factura estará finalizada con código de control generado.
+
+
