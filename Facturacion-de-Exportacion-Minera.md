@@ -60,5 +60,9 @@ Una vez finalizado la elaboración de una factura, esta puede contener algún er
 2. En el ícono Imprimir podemos imprimir o verificar el reporte de la factura anulada.
 3. En la ventana de Anulados verificamos la factura anulada y su estado, como se muestra en la imagen siguiente:
 
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/sis8.png)
+
 Haciendo Click en el ícono Imprimir en la ventana de anulados y sobre la factura anulada obtendremos el reporte de la factura.
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/sis9.png)
 
