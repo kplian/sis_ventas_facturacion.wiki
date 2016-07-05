@@ -11,4 +11,4 @@ Elegimos la opción **ventas**, para la emisión de las facturas de exportación
 
 Una vez ejecutado el ícono **nuevo**, el sistema iniciará la elaboración de la factura a través del formulario de ventas con los campos a ser llenados, algunos por defecto ya creados, otros opcionales y los de campo obligatorio señalados con asterisco (*), las flechas en la imagen indican el acceso a opciones de selección, abrir y/o guardar haciendo Click en cada una de ellas tal como se muestra a continuación:
 
-![](https://github.com/kplian/sis_ventas_facturacion/tree/master/documentacion/img/sis2.png)
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/sis2.png)
