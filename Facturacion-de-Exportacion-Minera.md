@@ -48,4 +48,15 @@ Verificada la factura, pasando al campo siguiente, será finalizada.
 
 Previamente el sistema desplegara una ventana mostrando el estado, al funcionario responsable en la administración y el campo para algún proveído, que a solo guardar la factura estará finalizada con código de control generado.
 
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/sis6.png)
+
+Ejecutando Click en el ícono Imprimir la factura de exportación se encuentra en estado de impresión en un original más tres copias.
+
+![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/sis7.png)
+
+Una vez finalizado la elaboración de una factura, esta puede contener algún error o no ser realizada la transacción comercial, por lo que es necesaria la anulación de la factura elaborada. En este caso procederemos a su anulación de la siguiente manera:
+
+1. Hacemos Click en ícono Anular, la factura elaborada debe encontrarse en estado finalizado para poder ser anulado.
+2. En el ícono Imprimir podemos imprimir o verificar el reporte de la factura anulada.
+3. En la ventana de Anulados verificamos la factura anulada y su estado, como se muestra en la imagen siguiente:
 
