@@ -1,4 +1,4 @@
-Welcome to the sis_ventas_facturacion wiki!
+
 # MANUAL DE FACTURACIÓN
 
 ## Introduccion
