@@ -49,12 +49,10 @@ Pasado al campo siguiente de la factura, será finalizado obteniéndose la factu
 
 Una vez finalizado la elaboración de una factura, esta puede contener algún error o no ser realizada la transacción comercial, por lo que es necesaria la anulación de la factura elaborada. En este caso procederemos a su anulación de la siguiente manera:
 
- ![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_fc6.png)
+ ![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_fc7.png)
 
 1. La factura elaborada debe encontrarse en estado finalizado para poder ser anulado.
 2. Procedemos a anular la factura haciendo Click en el ícono anular y esta desaparecerá del campo 1 y se ira al estado anulados.
 3. En el ícono imprimir podemos imprimir o verificar haciendo Click el reporte de la factura anulada como sigue:
-
- ![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_fc7.png)
 
  ![](https://github.com/kplian/sis_ventas_facturacion/blob/master/documentacion/img/s_fc8.png)
