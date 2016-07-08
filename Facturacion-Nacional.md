@@ -16,6 +16,8 @@ Las flechas indican el acceso a opciones de seleccionar, abrir y/o guardar hacie
 3. Campo opcional para la aclaración de alguna observación.
 4. La fecha de factura mostrará por defecto la del día de la operación.
 5. Los campos 5, 6 y 7 por lo general el sistema los genera de forma automática.
+6.
+7.
 8. En este campo se elegirá el tipo de moneda a aplicar para el cobro, que para la facturación nacional será en Bolivianos.
 9. Este campo registra el monto de la transacción, que necesariamente debe ser igual al del campo 16, de lo contrario no podrá ser guardado generando el sistema un mensaje por la diferencia.
 10. Campo para el registro en el caso de haber alguna exención (descuento en ventas, etc) en la transacción, se dejara en cero de no haber ninguna.
